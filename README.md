@@ -28,5 +28,10 @@ A tiny Game Boy Camera for Froggo's [EBC](https://github.com/leggomyfroggo/EBC)
 
 
 
-## Images
+## Images (Courtesy of Froggo)
 
+<img width="1438" height="2163" alt="bilde" src="https://github.com/user-attachments/assets/4d1aa534-8cf4-4a45-8c98-f311d01d6fc8" />
+
+<img width="905" height="1158" alt="bilde" src="https://github.com/user-attachments/assets/31fbd8b8-cbf0-4895-9bbe-d1508ea0bf6a" />
+
+<img width="930" height="1126" alt="bilde" src="https://github.com/user-attachments/assets/431e42a0-599c-4922-90bf-407c2c36c702" />
