@@ -1,5 +1,4 @@
 # CGBuCamera-Flaschart
-Game Boy Camera Flashcart using Froggo's uCart standard
 
 
 A tiny Game Boy Camera for [Froggo's](https://github.com/leggomyfroggo) [EBC](https://github.com/leggomyfroggo/EBC)
