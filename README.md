@@ -26,7 +26,7 @@ A tiny Game Boy Camera for Froggo's [EBC](https://github.com/leggomyfroggo/EBC)
 
 ## External Sensor Version
 
-###BOM:
+### BOM:
 
 | Reference             | Quantity | Value                       | Footprint        |
 |-----------------------|----------|-----------------------------|------------------|
@@ -44,6 +44,7 @@ A tiny Game Boy Camera for Froggo's [EBC](https://github.com/leggomyfroggo/EBC)
 
 Camera Sensor Pinout:
 
+<img width="234" height="342" alt="image" src="https://github.com/user-attachments/assets/af8947d7-7551-447d-8fd0-7c8c5d13b37d" />
 
 
 ## Images (Courtesy of Froggo)
