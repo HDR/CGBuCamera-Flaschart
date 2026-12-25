@@ -57,5 +57,5 @@ Camera Sensor Pinout:
 
 
 
-###Notes:
+### Notes:
 - The shells for each variant are currently unfinished, but these should work without shells.
