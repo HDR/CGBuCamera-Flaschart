@@ -4,7 +4,7 @@ Game Boy Camera Flashcart using Froggo's uCart standard
 
 A tiny Game Boy Camera for Froggo's [EBC](https://github.com/leggomyfroggo/EBC)
 
-## Embedded Sensor Version
+## [Embedded Sensor Version](https://github.com/HDR/CGBuCamera-Flaschart/tree/main/KiCad/Embedded%20Sensor%20Flashcart)
 
 ### BOM:
 
@@ -24,7 +24,13 @@ A tiny Game Boy Camera for Froggo's [EBC](https://github.com/leggomyfroggo/EBC)
 | U5                    | 1        | M64282FP/M64283FP           |                  |
 
 
+## External Sensor Version
 
+###BOM:
+
+| Reference             | Quantity | Value                       | Footprint        |
+|-----------------------|----------|-----------------------------|------------------|
+| Placeholder |         |                      |            |
 
 
 
@@ -35,3 +41,8 @@ A tiny Game Boy Camera for Froggo's [EBC](https://github.com/leggomyfroggo/EBC)
 <img width="905" height="1158" alt="bilde" src="https://github.com/user-attachments/assets/31fbd8b8-cbf0-4895-9bbe-d1508ea0bf6a" />
 
 <img width="930" height="1126" alt="bilde" src="https://github.com/user-attachments/assets/431e42a0-599c-4922-90bf-407c2c36c702" />
+
+
+
+###Notes:
+- The shells for each variant are currently unfinished, but these should work without shells.
